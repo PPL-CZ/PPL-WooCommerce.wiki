@@ -35,10 +35,19 @@ Stáhněte si zip soubor s pluginem od PPL. Soubor lze stáhnout dvěma způsoby
 
 ## Instalace do WordPress
 
-1. Nahrajte a nainstalujte stažený zip soubor do WordPress.
-2. Klikněte na "Pluginy" > "Přidat nový plugin".
-3. Klikněte na "Nahrát plugin", vyberte soubor `woocommerce-ppl.zip` a klikněte na "Install Now".
-4. Po instalaci najdete plugin v levé nabídce administrace WordPress.
+Nahrajte a nainstalujte stažený zip soubor do WordPress.
+1. Klikněte na "Pluginy" > "Přidat nový plugin".
+
+![image](https://github.com/user-attachments/assets/ef3d86fb-9181-401d-9a11-09460b9d2d43)
+
+2. Klikněte na "Nahrát plugin", vyberte soubor `PPL-WooCommerce-main.zip` a klikněte na "Install Now".
+
+![image](https://github.com/user-attachments/assets/85859f2c-341c-4493-8c84-5cb094669b1c)
+
+3. Po instalaci najdete plugin v levé nabídce administrace WordPress.
+
+![image](https://github.com/user-attachments/assets/90e0c10c-a5fa-4567-a9ea-8c783be518f3)
+
 
 ---
 
