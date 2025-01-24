@@ -1,5 +1,3 @@
-# PPL eCommerce plugin - WooCommerce
-
 ## Obsah
 
 1. [Stažení souboru](#stažení-souboru)
