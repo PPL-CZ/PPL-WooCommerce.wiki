@@ -1,1 +1,1 @@
-[WooCommerce uživatelská dokumentace](https://github.com/PPL-CZ/PPL-WooCommerce/wiki/WooCommerce-u%C5%BEivatelsk%C3%A1-dokumentace)
+[Uživatelská dokumentace](https://github.com/PPL-CZ/PPL-WooCommerce/wiki/U%C5%BEivatelsk%C3%A1-dokumentace)
