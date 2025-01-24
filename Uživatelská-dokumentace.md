@@ -55,11 +55,17 @@ Nahrajte a nainstalujte stažený zip soubor do WordPress.
 
 Po instalaci se zobrazí upozornění na nutnost nastavit přihlašovací údaje, které obdržíte od PPL. Klikněte na odkaz "přihlašovací údaje" a zadejte je.
 
+![image](https://github.com/user-attachments/assets/5b308519-9eb4-4eee-9bff-eeb783413ec9)
+
+
 ---
 
 ## Kontrola údajů
 
 Po uložení údajů budete informováni, zda jsou správné a funkční.
+
+![image](https://github.com/user-attachments/assets/bf996a17-e89d-48fe-9bab-a9b026dd1285)
+
 
 ---
 
@@ -67,17 +73,37 @@ Po uložení údajů budete informováni, zda jsou správné a funkční.
 
 Zadané údaje se použijí při generování etiket. Pokud budou chybět, budete upozorněni.
 
+![image](https://github.com/user-attachments/assets/e5f878d6-1efa-4e19-aeba-f9b5d44c7830)
+
+
 ---
 
 ## Synchronizace stavů objednávek
 
 Synchronizace probíhá pomocí cron úloch a maximální počet zásilek lze nastavit podle konfigurace WordPress.
 
+![image](https://github.com/user-attachments/assets/a8eeed8b-07fa-4abe-99bf-1236214f0b93)
+
+
+---
+
+## Ad nastavení
+
+Pokud budete chtít později upravit nastavení, stačí v levém menu administrace WordPress kliknout na PPL Plugin a poté na Nastavení.
+
+![image](https://github.com/user-attachments/assets/b30744b2-e133-43c7-ac92-eec4fd8246ec)
+
+
 ---
 
 ## Nastavení dopravy
 
-Vyberte zóny a přiřaďte jim odpovídající způsoby dopravy.
+Vyberte zóny a přiřaďte jim odpovídající způsoby dopravy. Nastavení detailů (např. ceny za dopravu apod.) lze nastavit pomocí tlačítka edit/upravit.
+
+![image](https://github.com/user-attachments/assets/9716d224-86b0-4e4f-a49e-8685fe1cb965)
+![image](https://github.com/user-attachments/assets/fc05c0fb-a207-4c7e-a83e-a27304ece90a)
+
+
 
 ---
 
@@ -85,11 +111,21 @@ Vyberte zóny a přiřaďte jim odpovídající způsoby dopravy.
 
 Pro aktivaci dopravy ji povolte pro jednotlivé měny a nastavte odpovídající ceny.
 
+![image](https://github.com/user-attachments/assets/18d3c571-1797-48bb-9eeb-32211bbfc2fa)
+
+
+
 ---
 
 ## Úprava objednávky
 
 V detailu objednávky lze upravit parametry, jako je služba, příjemce a odesílatel.
+
+![image](https://github.com/user-attachments/assets/ebc2e821-19b5-4851-ba42-57436eeb03f0)
+
+
+![image](https://github.com/user-attachments/assets/c9e758aa-72b1-44ad-8ed4-fde2a465a757)
+
 
 ---
 
@@ -97,11 +133,29 @@ V detailu objednávky lze upravit parametry, jako je služba, příjemce a odes�
 
 V objednávce lze přidat další balík, na každý se vytvoří etiketa.
 
+![image](https://github.com/user-attachments/assets/21ff8285-ed06-4315-9a9d-94445e3acaac)
+
+
 ---
 
 ## Tisk etiket
 
-Etikety lze vytisknout z detailu objednávky nebo seznamu objednávek.
+Etikety lze vytisknout z detailu objednávky pomocí „Tisk etiket“
+
+![image](https://github.com/user-attachments/assets/dd427bd9-64d0-4c7c-8ab0-aaca0d5c1d00)
+
+Po kliknuti na tlačítko „tisk etiket“ se zobrazí možnosti formátu tisku
+-	1x etiketa na stránku A4
+-	A4 4x formát – Umožňuje zvolit formát tisku podle pozice zvýrazněné na obrázku.
+
+![image](https://github.com/user-attachments/assets/11004652-4534-4d4b-a69a-484745607a55)
+
+Pozn. – Pokud zásilka obsahuje více balíků, automaticky se vygenerují etikety pro každý balík. Při druhotném tisku lze změnit formát etikety tlačítkem „Změnit“
+
+![image](https://github.com/user-attachments/assets/a8483114-d956-4b85-b450-b0485d7053ad)
+
+
+
 
 ---
 
@@ -109,15 +163,27 @@ Etikety lze vytisknout z detailu objednávky nebo seznamu objednávek.
 
 Označte objednávky a klikněte na "Vytisknout zásilky". Vyberte formát tisku.
 
+![image](https://github.com/user-attachments/assets/701fcab6-e1ab-4bde-aeea-05ac647e642e)
+
+
 ---
 
 ## Zrušit zásilku
 
 Kliknutím na "Zrušit tuto zásilku" se zásilka přepne do stavu "Storno" a vrátí se odesílateli.
 
+![image](https://github.com/user-attachments/assets/88a7e9d8-23c3-478f-b56f-d7511b32a49e)
+
+
 ---
 
 ## Objednání svozu
 
 V menu pluginu klikněte na "Svozy" a "Objednat svoz", vyplňte údaje a potvrďte objednání.
+
+![image](https://github.com/user-attachments/assets/f9dba15a-62a1-4d23-9c3a-3a5344889977)
+
+Dalším krokem je vyplnění údajů a kliknutí na „Vytvořit a objednat svoz“ 
+
+![image](https://github.com/user-attachments/assets/eafbfcc1-533a-47e0-a53d-d0a39ad0a51b)
 
