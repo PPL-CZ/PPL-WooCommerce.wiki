@@ -1,0 +1,109 @@
+# PPL eCommerce plugin - WooCommerce
+
+## Obsah
+
+1. [Stažení souboru](#stažení-souboru)
+2. [Instalace do WordPress](#instalace-do-wordpress)
+3. [Nastavení přihlašovacích údajů](#nastavení-přihlašovacích-údajů)
+4. [Kontrola údajů](#kontrola-údajů)
+5. [Nastavení etiket](#nastavení-etiket)
+6. [Synchronizace stavů objednávek](#synchronizace-stavů-objednávek)
+7. [Nastavení dopravy](#nastavení-dopravy)
+8. [Povolení dopravy pro konkrétní měny](#povolení-dopravy-pro-konkrétní-měny)
+9. [Úprava objednávky](#Úprava-objednávky)
+10. [Přidat balík](#přidat-balík)
+11. [Tisk etiket](#tisk-etiket)
+12. [Tisk ze seznamu objednávek](#tisk-ze-seznamu-objednávek)
+13. [Zrušit zásilku](#zrušit-zásilku)
+14. [Objednání svozu](#objednání-svozu)
+
+---
+
+## Stažení souboru
+
+Stáhněte si zip soubor s pluginem od PPL. Soubor lze stáhnout dvěma způsoby:
+
+1. Na [oficiálních stránkách společnosti PPL](https://ppl.cz)
+2. V GitHub repozitáři v sekci Code
+
+---
+
+## Instalace do WordPress
+
+1. Nahrajte a nainstalujte stažený zip soubor do WordPress.
+2. Klikněte na "Pluginy" > "Přidat nový plugin".
+3. Klikněte na "Nahrát plugin", vyberte soubor `woocommerce-ppl.zip` a klikněte na "Install Now".
+4. Po instalaci najdete plugin v levé nabídce administrace WordPress.
+
+---
+
+## Nastavení přihlašovacích údajů
+
+Po instalaci se zobrazí upozornění na nutnost nastavit přihlašovací údaje, které obdržíte od PPL. Klikněte na odkaz "přihlašovací údaje" a zadejte je.
+
+---
+
+## Kontrola údajů
+
+Po uložení údajů budete informováni, zda jsou správné a funkční.
+
+---
+
+## Nastavení etiket
+
+Zadané údaje se použijí při generování etiket. Pokud budou chybět, budete upozorněni.
+
+---
+
+## Synchronizace stavů objednávek
+
+Synchronizace probíhá pomocí cron úloch a maximální počet zásilek lze nastavit podle konfigurace WordPress.
+
+---
+
+## Nastavení dopravy
+
+Vyberte zóny a přiřaďte jim odpovídající způsoby dopravy.
+
+---
+
+## Povolení dopravy pro konkrétní měny
+
+Pro aktivaci dopravy ji povolte pro jednotlivé měny a nastavte odpovídající ceny.
+
+---
+
+## Úprava objednávky
+
+V detailu objednávky lze upravit parametry, jako je služba, příjemce a odesílatel.
+
+---
+
+## Přidat balík
+
+V objednávce lze přidat další balík, na každý se vytvoří etiketa.
+
+---
+
+## Tisk etiket
+
+Etikety lze vytisknout z detailu objednávky nebo seznamu objednávek.
+
+---
+
+## Tisk ze seznamu objednávek
+
+Označte objednávky a klikněte na "Vytisknout zásilky". Vyberte formát tisku.
+
+---
+
+## Zrušit zásilku
+
+Kliknutím na "Zrušit tuto zásilku" se zásilka přepne do stavu "Storno" a vrátí se odesílateli.
+
+---
+
+## Objednání svozu
+
+V menu pluginu klikněte na "Svozy" a "Objednat svoz", vyplňte údaje a potvrďte objednání.
+
