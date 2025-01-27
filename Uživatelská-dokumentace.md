@@ -21,12 +21,11 @@
 
 Stáhněte si zip soubor s pluginem od PPL. Soubor lze stáhnout dvěma způsoby:
 
-1. Na [oficiálních stránkách společnosti PPL](https://ppl.cz)
-2. V GitHub repozitáři v sekci Code
+1. V GitHub repozitáři v sekci Code
 
 ![image](https://github.com/user-attachments/assets/9131200b-1574-4ce2-8b50-bbbe456c2230)
 
-3. Oficiální WordPress repozitář – na levé straně možnosti ve WordPress – Pluginy – Přidat nový plugin - viz. snímek obrazovky níže
+2. Oficiální WordPress repozitář – na levé straně možnosti ve WordPress – Pluginy – Přidat nový plugin - viz. snímek obrazovky níže
 
 ![image](https://github.com/user-attachments/assets/538b2f7c-64e9-4afd-a228-c55a48de3ef6)
 
