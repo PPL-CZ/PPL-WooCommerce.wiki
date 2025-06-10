@@ -78,7 +78,7 @@ Zde můžete zvolit výdejní místa a země, které nebudou ve widgetu zobrazen
 
 ---
 
-## Nastavení etiket
+##Nastavení etiket
 
 Zadané údaje se použijí při generování etiket. Pokud budou chybět, budete upozorněni.
 
