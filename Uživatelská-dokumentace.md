@@ -15,6 +15,9 @@
 12. [Tisk ze seznamu objednávek](#tisk-ze-seznamu-objednávek)
 13. [Zrušit zásilku](#zrušit-zásilku)
 14. [Objednání svozu](#objednání-svozu)
+15. [Novinky](#novinky)
+16. [Odkazy](#odkazy)
+17. [Nahlásit problém](#nahlásit-problém)
 
 ---
 
