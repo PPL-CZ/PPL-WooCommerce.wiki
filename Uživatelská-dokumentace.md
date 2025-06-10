@@ -69,7 +69,7 @@ Po uložení údajů budete informováni, zda jsou správné a funkční.
 
 ---
 
-##Výdejní místa a země, které nelze používat
+## Výdejní místa a země, které nelze používat
 
 Zde můžete zvolit výdejní místa a země, které nebudou ve widgetu zobrazeny. Současně je možné nastavit jazyk, jenž bude použit pro zobrazení mapy.
 
@@ -78,7 +78,7 @@ Zde můžete zvolit výdejní místa a země, které nebudou ve widgetu zobrazen
 
 ---
 
-##Nastavení etiket
+## Nastavení etiket
 
 Zadané údaje se použijí při generování etiket. Pokud budou chybět, budete upozorněni.
 
