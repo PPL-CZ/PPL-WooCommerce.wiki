@@ -4,6 +4,7 @@
 2. [Instalace do WordPress](#instalace-do-wordpress)
 3. [Nastavení přihlašovacích údajů](#nastavení-přihlašovacích-údajů)
 4. [Kontrola údajů](#kontrola-údajů)
+5. [Výdejní místa a země, které nelze používat](#výdejní-místa-a-země,-které-nelze-používat)
 5. [Nastavení etiket](#nastavení-etiket)
 6. [Synchronizace stavů objednávek](#synchronizace-stavů-objednávek)
 7. [Nastavení dopravy](#nastavení-dopravy)
@@ -190,9 +191,31 @@ Kliknutím na "Zrušit tuto zásilku" se zásilka přepne do stavu "Storno" a vr
 
 V menu pluginu klikněte na "Svozy" a "Objednat svoz", vyplňte údaje a potvrďte objednání.
 
-![image](https://github.com/user-attachments/assets/f9dba15a-62a1-4d23-9c3a-3a5344889977)
+![image](https://github.com/user-attachments/assets/d8a09575-6753-4a56-a841-cc4bb5c4aff4)
 
 Dalším krokem je vyplnění údajů a kliknutí na „Vytvořit a objednat svoz“ 
 
 ![image](https://github.com/user-attachments/assets/eafbfcc1-533a-47e0-a53d-d0a39ad0a51b)
 
+
+---
+![image](https://github.com/user-attachments/assets/1ba66e96-0095-467e-bb87-6223dccd2837)
+
+
+## Novinky
+
+Sekce **Novinky** slouží k informování uživatelů o nejnovějších aktualizacích, vylepšeních a opravách v rámci pluginu.
+
+
+## Odkazy
+
+Zde naleznete odkazy na dokumentaci a další užitečné informace související s PPL Pluginem.
+
+
+## Nahlásit problém
+
+Tato sekce slouží k nahlášení problému týkajícího se pluginu. V případě, že máte nějaký problém, lze vyplnit Váš kontaktní e-mail a popsat svůj problém. Tlačítkem odeslat se k nám dostanou zmíněné údaje a výpis systémových logů, který nám pomůže v následném řešení. 
+
+Tlačítkem Do schránky se zkopírují všechny údaje do Vaší schránky a ty nám potom můžete odeslat, jakýmkoliv způsobem uznáte za vhodné.
+
+![image](https://github.com/user-attachments/assets/a02a481d-a8ea-42f4-b3a3-6d4bb22fcdcd)
