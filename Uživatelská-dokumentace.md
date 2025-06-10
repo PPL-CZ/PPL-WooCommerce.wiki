@@ -62,6 +62,7 @@ Po instalaci se zobrazí upozornění na nutnost nastavit přihlašovací údaje
 ## Kontrola údajů
 
 Po uložení údajů budete informováni, zda jsou správné a funkční.
+**Pozor pokud údaje nebudou vyplněný, náš modul a s tím i naše dopravní služby nebudou fungovat.**
 
 ![image](https://github.com/user-attachments/assets/bf996a17-e89d-48fe-9bab-a9b026dd1285)
 
