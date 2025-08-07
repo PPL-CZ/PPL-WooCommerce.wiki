@@ -86,7 +86,7 @@ Zde můžete zvolit výdejní místa a země, které nebudou ve widgetu zobrazen
 
 Zadané údaje se použijí při generování etiket. Pokud budou chybět, budete upozorněni.
 
-![image](https://github.com/user-attachments/assets/e5f878d6-1efa-4e19-aeba-f9b5d44c7830)
+<img width="989" height="721" alt="image" src="https://github.com/user-attachments/assets/84055531-cfa3-45aa-a89e-b0c4f32e5e8d" />
 
 
 ---
@@ -134,7 +134,7 @@ Pro aktivaci dopravy ji povolte pro jednotlivé měny a nastavte odpovídající
 
 V detailu objednávky lze upravit parametry, jako je služba, příjemce a odesílatel.
 
-![image](https://github.com/user-attachments/assets/ebc2e821-19b5-4851-ba42-57436eeb03f0)
+<img width="298" height="260" alt="image" src="https://github.com/user-attachments/assets/e932c319-40ab-4731-b4b4-9d7bf4cd518f" />
 
 
 ![image](https://github.com/user-attachments/assets/c9e758aa-72b1-44ad-8ed4-fde2a465a757)
@@ -146,7 +146,7 @@ V detailu objednávky lze upravit parametry, jako je služba, příjemce a odes�
 
 V objednávce lze přidat další balík, na každý se vytvoří etiketa.
 
-![image](https://github.com/user-attachments/assets/21ff8285-ed06-4315-9a9d-94445e3acaac)
+<img width="298" height="258" alt="image" src="https://github.com/user-attachments/assets/9f8e1d2d-9a52-4fd3-b4d9-ff61621170d4" />
 
 
 ---
@@ -155,17 +155,17 @@ V objednávce lze přidat další balík, na každý se vytvoří etiketa.
 
 Etikety lze vytisknout z detailu objednávky pomocí „Tisk etiket“
 
-![image](https://github.com/user-attachments/assets/dd427bd9-64d0-4c7c-8ab0-aaca0d5c1d00)
+<img width="298" height="258" alt="image" src="https://github.com/user-attachments/assets/baa4f363-b659-4ab8-b719-bdb2e101d376" />
 
 Po kliknuti na tlačítko „tisk etiket“ se zobrazí možnosti formátu tisku
 -	1x etiketa na stránku A4
 -	A4 4x formát – Umožňuje zvolit formát tisku podle pozice zvýrazněné na obrázku.
 
-![image](https://github.com/user-attachments/assets/11004652-4534-4d4b-a69a-484745607a55)
+<img width="794" height="578" alt="image" src="https://github.com/user-attachments/assets/6e75a8b7-ec50-4be3-8ae5-8a9a3cc54cf7" />
 
 Pozn. – Pokud zásilka obsahuje více balíků, automaticky se vygenerují etikety pro každý balík. Při druhotném tisku lze změnit formát etikety tlačítkem „Změnit“
 
-![image](https://github.com/user-attachments/assets/a8483114-d956-4b85-b450-b0485d7053ad)
+<img width="306" height="421" alt="image" src="https://github.com/user-attachments/assets/b3189394-371d-4ae1-b0c7-1b38096ccd19" />
 
 
 
@@ -176,7 +176,7 @@ Pozn. – Pokud zásilka obsahuje více balíků, automaticky se vygenerují eti
 
 Označte objednávky a klikněte na "Vytisknout zásilky". Vyberte formát tisku.
 
-![image](https://github.com/user-attachments/assets/701fcab6-e1ab-4bde-aeea-05ac647e642e)
+<img width="956" height="391" alt="image" src="https://github.com/user-attachments/assets/c7618b54-d473-40d4-b636-35d419836f9f" />
 
 
 ---
@@ -185,7 +185,7 @@ Označte objednávky a klikněte na "Vytisknout zásilky". Vyberte formát tisku
 
 Kliknutím na "Zrušit tuto zásilku" se zásilka přepne do stavu "Storno" a vrátí se odesílateli.
 
-![image](https://github.com/user-attachments/assets/88a7e9d8-23c3-478f-b56f-d7511b32a49e)
+<img width="295" height="449" alt="image" src="https://github.com/user-attachments/assets/1803b1f8-8317-42b8-bb27-1003f9470adc" />
 
 
 ---
